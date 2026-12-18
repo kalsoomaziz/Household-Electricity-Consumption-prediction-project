@@ -1,0 +1,8 @@
+{
+    "MAE": 1.526,
+    "MSE": 3.54,
+    "RMSE": 1.882,
+    "R2": 0.668,
+    "training_records": 800,
+    "testing_records": 200
+}
